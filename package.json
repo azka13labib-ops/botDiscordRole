@@ -1,0 +1,23 @@
+{
+  "name": "kesatria-voice-bot",
+  "version": "1.0.0",
+  "description": "Discord bot untuk melacak keaktifan member di voice channel dan memberikan role Kesatria Voice.",
+  "type": "module",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/database.js && node --check src/tracker.js && node --check src/scheduler.js && node --check src/commands.js && node --check src/ui.js && node --check scripts/db-tools.js && node --check scripts/db-menu.js",
+    "db": "node scripts/db-menu.js",
+    "db:raw": "node scripts/db-tools.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "node-cron": "^4.6.0"
+  }
+}

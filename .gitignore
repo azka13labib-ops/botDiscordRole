@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+
+# SQLite database and its runtime side files
+voice_tracker.db
+voice_tracker.db-shm
+voice_tracker.db-wal
